@@ -1,0 +1,259 @@
+{
+  "schemaVersion": "1.0.0",
+  "pageId": "rooftop-lantern-01",
+  "title": "The Rooftop Lantern",
+  "subtitle": "A Wordless 6-Panel Physics Comic",
+  "issueNumber": "NO. 01",
+  "layout": {
+    "desktop": {
+      "columns": 3,
+      "rows": 2
+    },
+    "mobile": {
+      "columns": 2,
+      "rows": 3
+    },
+    "gutterPx": 18
+  },
+  "palette": {
+    "paper": "#f4ead5",
+    "ink": "#1c1816",
+    "duskSky": "#4d647d",
+    "dawnSky": "#f4be66",
+    "halftoneDusk": "#29384a",
+    "halftoneDawn": "#d97a2b",
+    "brass": "#d49b38",
+    "accentFluid": "#2d8fd9",
+    "accentSound": "#d94e34",
+    "accentLight": "#f0a92b",
+    "accentObject": "#3b9e6c"
+  },
+  "panels": [
+    {
+      "id": "p1",
+      "order": 1,
+      "scene": "rainy-eaves",
+      "initialLight": 0.08,
+      "frameWobbleSeed": 11,
+      "interactables": [
+        {
+          "id": "spout-valve",
+          "kind": "lever",
+          "x": 0.62,
+          "y": 0.56,
+          "radius": 0.16
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "order": 2,
+      "scene": "storm-shutter",
+      "initialLight": 0.08,
+      "frameWobbleSeed": 23,
+      "interactables": [
+        {
+          "id": "shutter-handle",
+          "kind": "shutter",
+          "x": 0.52,
+          "y": 0.52,
+          "radius": 0.19
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "order": 3,
+      "scene": "rooftop-belfry",
+      "initialLight": 0.08,
+      "frameWobbleSeed": 37,
+      "interactables": [
+        {
+          "id": "windup-key",
+          "kind": "key",
+          "x": 0.5,
+          "y": 0.44,
+          "radius": 0.17
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "order": 4,
+      "scene": "attic-waterwheel",
+      "initialLight": 0.06,
+      "frameWobbleSeed": 49,
+      "interactables": [
+        {
+          "id": "waterwheel-hub",
+          "kind": "wheel",
+          "x": 0.34,
+          "y": 0.55,
+          "radius": 0.17
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "order": 5,
+      "scene": "clockmakers-bell",
+      "initialLight": 0.06,
+      "frameWobbleSeed": 61,
+      "interactables": [
+        {
+          "id": "seesaw-ramp",
+          "kind": "ramp",
+          "x": 0.42,
+          "y": 0.66,
+          "radius": 0.18
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "order": 6,
+      "scene": "moonflower-lantern",
+      "initialLight": 0.06,
+      "frameWobbleSeed": 73,
+      "interactables": [
+        {
+          "id": "clockwork-wren",
+          "kind": "wren",
+          "x": 0.36,
+          "y": 0.66,
+          "radius": 0.18
+        }
+      ]
+    }
+  ],
+  "portals": [
+    {
+      "id": "portal-fluid-p1-p4",
+      "type": "fluid",
+      "label": "RAIN DRIP",
+      "transferVelocityScale": 1,
+      "from": {
+        "panelId": "p1",
+        "edge": "bottom",
+        "offset": 0.58
+      },
+      "to": {
+        "panelId": "p4",
+        "edge": "top",
+        "offset": 0.34
+      }
+    },
+    {
+      "id": "portal-object-p4-p5",
+      "type": "object",
+      "label": "BRASS MARBLE",
+      "transferVelocityScale": 1.05,
+      "from": {
+        "panelId": "p4",
+        "edge": "right",
+        "offset": 0.72
+      },
+      "to": {
+        "panelId": "p5",
+        "edge": "left",
+        "offset": 0.62
+      }
+    },
+    {
+      "id": "portal-sound-p5-p2",
+      "type": "sound",
+      "label": "BELL SHOCKWAVE",
+      "transferVelocityScale": 1,
+      "from": {
+        "panelId": "p5",
+        "edge": "top",
+        "offset": 0.66
+      },
+      "to": {
+        "panelId": "p2",
+        "edge": "bottom",
+        "offset": 0.54
+      }
+    },
+    {
+      "id": "portal-sound-p5-p6",
+      "type": "sound",
+      "label": "BELL CHIME",
+      "transferVelocityScale": 0.9,
+      "from": {
+        "panelId": "p5",
+        "edge": "right",
+        "offset": 0.46
+      },
+      "to": {
+        "panelId": "p6",
+        "edge": "left",
+        "offset": 0.52
+      }
+    },
+    {
+      "id": "portal-light-p2-p3",
+      "type": "light",
+      "label": "SUNBEAM",
+      "transferVelocityScale": 1,
+      "from": {
+        "panelId": "p2",
+        "edge": "right",
+        "offset": 0.44
+      },
+      "to": {
+        "panelId": "p3",
+        "edge": "left",
+        "offset": 0.44
+      }
+    },
+    {
+      "id": "portal-light-p2-p5",
+      "type": "light",
+      "label": "DAYLIGHT",
+      "transferVelocityScale": 1,
+      "from": {
+        "panelId": "p2",
+        "edge": "bottom",
+        "offset": 0.34
+      },
+      "to": {
+        "panelId": "p5",
+        "edge": "top",
+        "offset": 0.34
+      }
+    },
+    {
+      "id": "portal-light-p3-p6",
+      "type": "light",
+      "label": "GOLDEN WARMTH",
+      "transferVelocityScale": 1,
+      "from": {
+        "panelId": "p3",
+        "edge": "bottom",
+        "offset": 0.72
+      },
+      "to": {
+        "panelId": "p6",
+        "edge": "top",
+        "offset": 0.72
+      }
+    },
+    {
+      "id": "portal-object-p3-p6",
+      "type": "object",
+      "label": "WIND-UP KEY",
+      "transferVelocityScale": 1,
+      "from": {
+        "panelId": "p3",
+        "edge": "bottom",
+        "offset": 0.48
+      },
+      "to": {
+        "panelId": "p6",
+        "edge": "top",
+        "offset": 0.36
+      }
+    }
+  ]
+}
