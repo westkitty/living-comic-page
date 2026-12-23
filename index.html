@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>The Living Comic Page — The Rooftop Lantern</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="masthead">
+        <div class="masthead-title">
+          <span class="issue-badge" id="issue-badge">NO. 01</span>
+          <h1 id="page-title">The Rooftop Lantern</h1>
+        </div>
+        <div class="toolbar">
+          <button type="button" class="comic-btn" id="btn-xray" data-testid="btn-xray" aria-pressed="false">
+            Gutter X-Ray
+          </button>
+          <button type="button" class="comic-btn" id="btn-mute" data-testid="btn-mute" aria-pressed="false">
+            Sound: On
+          </button>
+          <button type="button" class="comic-btn" id="btn-schema" data-testid="btn-schema">
+            Schema
+          </button>
+          <button type="button" class="comic-btn" id="btn-reset" data-testid="btn-reset">
+            Reset
+          </button>
+        </div>
+      </header>
+
+      <main class="comic-sheet" id="comic-sheet">
+        <div class="comic-grid" id="comic-grid"></div>
+      </main>
+
+      <canvas id="gutter-overlay" aria-hidden="true"></canvas>
+
+      <div class="modal-backdrop hidden" id="schema-modal" role="dialog" aria-modal="true" aria-label="Comic Page JSON Schema">
+        <div class="modal-card">
+          <div class="modal-header">
+            <h2>Comic Page JSON Data</h2>
+            <button type="button" class="comic-btn" id="btn-close-schema">Close</button>
+          </div>
+          <p class="modal-note">
+            This comic page is loaded directly from <code>src/data/page-01.json</code> conforming to <code>docs/page-schema.json</code>.
+          </p>
+          <pre id="schema-json"></pre>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
