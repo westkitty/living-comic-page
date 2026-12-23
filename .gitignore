@@ -1,0 +1,6 @@
+node_modules/
+dist/
+artifacts/*.mp4
+artifacts/*.webm
+artifacts/tmp-video/
+.DS_Store
